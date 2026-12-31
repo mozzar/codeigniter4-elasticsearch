@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         colors="true"
+         cacheDirectory=".phpunit.cache"
+         executionOrder="depends,defects"
+         beStrictAboutOutputDuringTests="true"
+         failOnRisky="true"
+         failOnWarning="true">
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests</directory>
+            <exclude>tests/Benchmark</exclude>
+            <exclude>tests/Index/IndexManagerIntegrationTest.php</exclude>
+            <exclude>tests/Query/QueryBulkIntegrationTest.php</exclude>
+            <exclude>tests/Model/SearchableModelIntegrationTest.php</exclude>
+            <exclude>tests/Index/IndexMigrationIntegrationTest.php</exclude>
+            <exclude>tests/Client/ClientManagerPingIntegrationTest.php</exclude>
+            <exclude>tests/Sync/SynchronizerIntegrationTest.php</exclude>
+            <exclude>tests/Commands/CommandIntegrationTest.php</exclude>
+        </testsuite>
+        <testsuite name="Integration">
+            <file>tests/Index/IndexManagerIntegrationTest.php</file>
+            <file>tests/Query/QueryBulkIntegrationTest.php</file>
+            <file>tests/Model/SearchableModelIntegrationTest.php</file>
+            <file>tests/Index/IndexMigrationIntegrationTest.php</file>
+            <file>tests/Client/ClientManagerPingIntegrationTest.php</file>
+            <file>tests/Sync/SynchronizerIntegrationTest.php</file>
+            <file>tests/Commands/CommandIntegrationTest.php</file>
+        </testsuite>
+    </testsuites>
+</phpunit>

@@ -1,0 +1,75 @@
+#-------------------------
+# Composer
+#-------------------------
+/vendor/
+/composer.lock
+auth.json
+composer.phar
+
+#-------------------------
+# Local / internal
+#-------------------------
+/demo/
+/tools/
+/GUIDE.md
+
+#-------------------------
+# Environment
+#-------------------------
+.env
+.env.*
+!.env.example
+
+#-------------------------
+# Tests / build
+#-------------------------
+/phpunit.xml
+.phpunit.result.cache
+.phpunit.cache/
+.php-cs-fixer.cache
+.php-cs-fixer.php
+/build/
+/coverage/
+clover.xml
+*.cov
+php_errors.log
+
+/tests/_support/writable/*.sqlite
+/tests/_support/writable/*.sqlite-journal
+/tests/_support/writable/*.db
+
+#-------------------------
+# IDE
+#-------------------------
+.idea/
+*.iml
+.vscode/
+/nbproject/
+/nbbuild/
+/nbdist/
+/nbactions.xml
+/nb-configuration.xml
+/.nb-gradle/
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+.phpintel
+
+#-------------------------
+# OS
+#-------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*~
+.directory
+.Trash-*
+.php-version

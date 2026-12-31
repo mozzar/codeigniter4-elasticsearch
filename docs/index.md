@@ -12,3 +12,4 @@
 - [Events](events.md)
 - [Performance](../PERFORMANCE.md)
 - [Tests](../README.md#tests)
+- [Contributing](../CONTRIBUTING.md)

@@ -162,6 +162,12 @@ composer test
 
 Benchmarks live in a separate suite: `composer benchmark`.
 
+## Contributing
+
+Suggestions, bugs, and other feedback are welcome as issues. Pull requests with fixes are welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+If this package helps you, a GitHub star is appreciated.
+
 ## License
 
 MIT

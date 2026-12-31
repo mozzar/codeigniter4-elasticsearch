@@ -5,6 +5,7 @@
 [![PHP](https://img.shields.io/packagist/php-v/mozzar/codeigniter4-elasticsearch)](https://packagist.org/packages/mozzar/codeigniter4-elasticsearch)
 [![Downloads](https://img.shields.io/packagist/dt/mozzar/codeigniter4-elasticsearch)](https://packagist.org/packages/mozzar/codeigniter4-elasticsearch)
 [![Tests](https://img.shields.io/github/actions/workflow/status/mozzar/codeigniter4-elasticsearch/tests.yml?label=tests)](https://github.com/mozzar/codeigniter4-elasticsearch/actions/workflows/tests.yml)
+[![Docs](https://img.shields.io/badge/docs-online-blue)](https://mozzar.github.io/codeigniter4-elasticsearch/)
 [![Status](https://img.shields.io/badge/status-pre--release-orange)](https://github.com/mozzar/codeigniter4-elasticsearch)
 
 Unofficial Elasticsearch integration for CodeIgniter 4. This is not an official CodeIgniter package.
@@ -141,6 +142,8 @@ php spark elasticsearch:reindex "App\\Models\\ProductModel"
 ```
 
 ## Docs
+
+The same notes are published at [mozzar.github.io/codeigniter4-elasticsearch](https://mozzar.github.io/codeigniter4-elasticsearch/).
 
 - [Installation](docs/installation.md)
 - [Configuration](docs/configuration.md)

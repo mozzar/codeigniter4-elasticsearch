@@ -25,4 +25,4 @@ elasticsearch.connections.main.apiKey =
 
 The package discovers Spark commands and CodeIgniter services automatically.
 
-After publishing the config, create a CodeIgniter migration with `ElasticsearchTrait`, run `php spark migrate`, and add a searchable model. See the application flow in the [README](../README.md).
+After publishing the config, create a CodeIgniter migration with `ElasticsearchTrait`, run `php spark migrate`, and add a searchable model. The [home page](index.md) has the full application flow.

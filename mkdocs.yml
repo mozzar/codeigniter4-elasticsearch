@@ -1,0 +1,46 @@
+site_name: CodeIgniter 4 Elasticsearch
+site_description: Unofficial Elasticsearch integration for CodeIgniter 4
+site_url: https://mozzar.github.io/codeigniter4-elasticsearch/
+repo_url: https://github.com/mozzar/codeigniter4-elasticsearch
+repo_name: mozzar/codeigniter4-elasticsearch
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Configuration: configuration.md
+  - Services: services.md
+  - Indices: indices.md
+  - Migrations: migrations.md
+  - Query builder: query.md
+  - Bulk API: bulk.md
+  - Models: models.md
+  - Commands: commands.md
+  - Events: events.md
+  - Performance: performance.md
+  - Changelog: changelog.md
+  - Contributing: contributing.md

@@ -29,6 +29,10 @@ composer.phar
 .php-cs-fixer.cache
 .php-cs-fixer.php
 /build/
+/site/
+/docs/performance.md
+/docs/changelog.md
+/docs/contributing.md
 /coverage/
 clover.xml
 *.cov
